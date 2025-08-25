@@ -1,0 +1,616 @@
+/* CSS Variables for consistent design */
+:root {
+  --primary-color: #0f1fda;
+  --secondary-color: #1222b1;
+  --accent-color: #dae2e9;
+  --text-color: #333;
+  --light-bg: #f8f9fa;
+  --border-radius: 16px;
+  --box-shadow: 0 4px 15px rgba(15, 31, 218, 0.15);
+  --transition: all 0.3s ease;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+/* Banner section */
+.imageinfo-container11 {
+  position: relative;
+  width: 100%;
+  max-width: 1550px;
+  height: 400px;
+  margin: 80px auto 0; /* account for fixed navbar */
+  background-image: url("https://media.istockphoto.com/id/1300845626/photo/volunteer-hands-holding-seedlings-in-soil.jpg?s=612x612&w=0&k=20&c=ZkLh1YHjv5nUu0KXoXWbWcX9cY7rE1F8b4lYk3V4gU=");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.imageinfo-container11::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* Content sections */
+.newdiv {
+  margin: 60px auto;
+  width: 100%;
+  max-width: 1400px;
+  padding: 0 20px;
+}
+
+.newdiv-title {
+  font-size: clamp(2rem, 4vw + 1.5rem, 2.5rem);
+  font-weight: 700;
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.newdiv-hr {
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  border: none;
+  width: 80%;
+  max-width: 400px;
+  margin: 20px auto;
+  border-radius: 2px;
+}
+
+.kk {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: clamp(1rem, 1.5vw + 0.8rem, 1.2rem);
+  text-align: center;
+  margin: 20px auto 40px;
+  max-width: 800px;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+/* Foundation cards grid */
+.al {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin: 40px auto;
+}
+
+.imk {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: var(--border-radius);
+  padding: 25px;
+  text-align: center;
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 600px;
+}
+
+.imk:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(15, 31, 218, 0.25);
+}
+
+.foundation-image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+}
+
+.imk:hover .foundation-image {
+  transform: scale(1.05);
+}
+
+.foundation-name {
+  font-size: clamp(1.3rem, 2vw + 1rem, 1.6rem);
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.foundation-hr {
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  border: none;
+  width: 60%;
+  margin: 10px auto 15px;
+  border-radius: 1px;
+}
+
+.foundation-description {
+  font-size: clamp(0.9rem, 1vw + 0.7rem, 0.95rem);
+  line-height: 1.6;
+  color: var(--text-color);
+  margin-bottom: 20px;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btons {
+  margin-top: auto;
+}
+
+.donate-button {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-size: clamp(0.9rem, 1vw + 0.7rem, 1rem);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 15px rgba(15, 31, 218, 0.3);
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.donate-button:hover {
+  background: linear-gradient(135deg, #060f71, #0a1a8a);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(15, 31, 218, 0.4);
+}
+
+/* Second row of foundation cards */
+.lp {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin: 40px auto;
+}
+
+.imk1 {
+  background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+  border: 1px solid #e9ecef;
+  border-radius: var(--border-radius);
+  padding: 25px;
+  text-align: center;
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 600px;
+}
+
+.imk1:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.foundation-image1 {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: var(--transition);
+}
+
+.imk1:hover .foundation-image1 {
+  transform: scale(1.05);
+}
+
+.foundation-name1,
+.foundation-name11 {
+  font-size: clamp(1.3rem, 2vw + 1rem, 1.6rem);
+  font-weight: 700;
+  color: #ededf2;
+  margin-bottom: 10px;
+}
+
+.foundation-hr1 {
+  height: 2px;
+  background: linear-gradient(90deg, #ededf2, #d1d1d1);
+  border: none;
+  width: 60%;
+  margin: 10px auto 15px;
+  border-radius: 1px;
+}
+
+.foundation-description1 {
+  font-size: clamp(0.9rem, 1vw + 0.7rem, 0.95rem);
+  line-height: 1.6;
+  color: #ededf2;
+  margin-bottom: 20px;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Services section */
+.servac {
+  margin: 80px auto 0;
+  background: var(--accent-color);
+  padding: 60px 20px;
+  width: 100%;
+}
+
+.kaka {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.servac-title {
+  font-size: clamp(2rem, 4vw + 1.5rem, 2.5rem);
+  font-weight: 700;
+  color: var(--secondary-color);
+  margin-bottom: 15px;
+}
+
+.servac-hr {
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  border: none;
+  width: 80%;
+  max-width: 400px;
+  margin: 20px auto;
+  border-radius: 2px;
+}
+
+.servac-description {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: clamp(1rem, 1.5vw + 0.8rem, 1.2rem);
+  margin: 20px auto 40px;
+  max-width: 800px;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.legacy {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin: 0 auto;
+  max-width: 1400px;
+}
+
+.foodservices {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: var(--border-radius);
+  padding: 25px;
+  text-align: center;
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 400px;
+}
+
+.foodservices:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(15, 31, 218, 0.2);
+}
+
+.foundation-image11 {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+}
+
+.foodservices:hover .foundation-image11 {
+  transform: scale(1.05);
+}
+
+.foodl {
+  color: var(--secondary-color);
+  font-size: clamp(1.2rem, 1.8vw + 1rem, 1.4rem);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.food-hr {
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  border: none;
+  width: 60%;
+  margin: 10px auto 15px;
+  border-radius: 1px;
+}
+
+.foodservices p {
+  font-size: clamp(0.9rem, 1vw + 0.7rem, 0.95rem);
+  line-height: 1.6;
+  color: var(--text-color);
+  margin: 0;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1200px) {
+  .newdiv,
+  .legacy {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+  
+  .al,
+  .lp {
+    gap: 25px;
+  }
+  
+  .imageinfo-container11 {
+    height: 350px;
+  }
+}
+
+@media (max-width: 900px) {
+  .newdiv {
+    margin: 40px auto;
+  }
+  
+  .al,
+  .lp {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .imk,
+  .imk1 {
+    padding: 20px;
+    min-height: 550px;
+  }
+  
+  .legacy {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .foodservices {
+    padding: 20px;
+    min-height: 350px;
+  }
+  
+  .imageinfo-container11 {
+    height: 300px;
+  }
+  
+  .servac {
+    padding: 40px 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .newdiv,
+  .servac {
+    padding: 0 10px;
+  }
+  
+  .al,
+  .lp {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .imk,
+  .imk1 {
+    padding: 20px;
+    min-height: auto;
+  }
+  
+  .legacy {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .foodservices {
+    padding: 20px;
+    min-height: auto;
+  }
+  
+  .imageinfo-container11 {
+    height: 250px;
+  }
+  
+  .donate-button {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 375px) {
+  .imk,
+  .imk1 {
+    padding: 15px;
+  }
+  
+  .foodservices {
+    padding: 15px;
+  }
+  
+  .imageinfo-container11 {
+    height: 200px;
+  }
+  
+  .donate-button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+  .donate-button {
+    min-height: 48px;
+    min-width: 48px;
+  }
+  
+  .imk:hover,
+  .imk1:hover,
+  .foodservices:hover {
+    transform: none;
+  }
+  
+  .imk:hover .foundation-image,
+  .imk1:hover .foundation-image1,
+  .foodservices:hover .foundation-image11 {
+    transform: none;
+  }
+  
+  .donate-button:hover {
+    transform: none;
+  }
+}
+
+/* Landscape orientation for mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+  .imageinfo-container11 {
+    height: 180px;
+  }
+  
+  .imk,
+  .imk1 {
+    min-height: 450px;
+  }
+  
+  .foodservices {
+    min-height: 300px;
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .imk,
+  .imk1,
+  .foodservices,
+  .donate-button,
+  .foundation-image,
+  .foundation-image1,
+  .foundation-image11 {
+    transition: none;
+  }
+  
+  .imk:hover,
+  .imk1:hover,
+  .foodservices:hover,
+  .donate-button:hover {
+    transform: none;
+  }
+  
+  .imk:hover .foundation-image,
+  .imk1:hover .foundation-image1,
+  .foodservices:hover .foundation-image11 {
+    transform: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .imk,
+  .imk1,
+  .foodservices {
+    box-shadow: none;
+    border: 1px solid #000;
+    break-inside: avoid;
+  }
+  
+  .donate-button {
+    border: 1px solid #000;
+    background: none;
+    color: #000;
+  }
+  
+  .foundation-image,
+  .foundation-image1,
+  .foundation-image11 {
+    filter: grayscale(100%);
+  }
+}
+
+/* Loading animation for images */
+.foundation-image,
+.foundation-image1,
+.foundation-image11 {
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stagger animation for cards */
+.imk,
+.imk1,
+.foodservices {
+  opacity: 0;
+  animation: slideInUp 0.6s ease-out forwards;
+}
+
+.imk:nth-child(1) { animation-delay: 0.1s; }
+.imk:nth-child(2) { animation-delay: 0.2s; }
+.imk1:nth-child(1) { animation-delay: 0.3s; }
+.imk1:nth-child(2) { animation-delay: 0.4s; }
+.foodservices:nth-child(1) { animation-delay: 0.5s; }
+.foodservices:nth-child(2) { animation-delay: 0.6s; }
+.foodservices:nth-child(3) { animation-delay: 0.7s; }
+.foodservices:nth-child(4) { animation-delay: 0.8s; }
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Reduced motion override */
+@media (prefers-reduced-motion: reduce) {
+  .foundation-image,
+  .foundation-image1,
+  .foundation-image11,
+  .imk,
+  .imk1,
+  .foodservices {
+    animation: none;
+    opacity: 1;
+  }
+}
